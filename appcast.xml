@@ -6,6 +6,15 @@
     <language>de</language>
 <!--ITEMS-->
     <item>
+      <title>Version 1.0.5</title>
+      <pubDate>Tue, 22 Dec 2026 15:39:17 GMT</pubDate>
+      <sparkle:version>7</sparkle:version>
+      <sparkle:shortVersionString>1.0.5</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>Canva-Anmeldung fordert das Schreibrecht für Designs an</li><li>Voraussetzung für die Live-Vorschau über das Developer Portal</li></ul>]]></description>
+      <enclosure url="https://github.com/joeisback/sermonstudio-releases/releases/download/v1.0.5/SermonStudio-1.0.5.zip" length="1701450" type="application/octet-stream" sparkle:edSignature="cZX2u2FkFG4f8+zahU66iuwFArfmbtlNshn+uTULd7GHvvHa/bTfqlym9puW/gcIJAtFwOOCA0ILD6rzo4GwAA=="/>
+    </item>
+    <item>
       <title>Version 1.0.4</title>
       <pubDate>Tue, 22 Dec 2026 13:23:45 GMT</pubDate>
       <sparkle:version>6</sparkle:version>

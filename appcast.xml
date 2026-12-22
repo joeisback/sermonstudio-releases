@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>SermonStudio</title>
+    <link>https://github.com/joeisback/sermonstudio-releases</link>
+    <language>de</language>
+<!--ITEMS-->
+    <item>
+      <title>Version 1.0.0</title>
+      <pubDate>Tue, 22 Dec 2026 11:55:52 GMT</pubDate>
+      <sparkle:version>2</sparkle:version>
+      <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>Erste Version von SermonStudio als Mac-App</li><li>Canva, Notion und Claude mit eigenen Zugängen in den Einstellungen</li><li>Oberfläche aktualisiert sich automatisch, ⌘R lädt sie neu</li></ul>]]></description>
+      <enclosure url="https://github.com/joeisback/sermonstudio-releases/releases/download/v1.0.0/SermonStudio-1.0.0.zip" length="1642400" type="application/octet-stream" sparkle:edSignature="Mh7G8MJVtPKsNfmC7NnSxpCfcN9JHKB9qV5iqTEbnjQP8shs3Ycn+eN2W6aNtEFE6Acea2RWfKWA9zuVwwJzBQ=="/>
+    </item>
+  </channel>
+</rss>

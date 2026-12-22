@@ -6,6 +6,15 @@
     <language>de</language>
 <!--ITEMS-->
     <item>
+      <title>Version 1.0.4</title>
+      <pubDate>Tue, 22 Dec 2026 13:23:45 GMT</pubDate>
+      <sparkle:version>6</sparkle:version>
+      <sparkle:shortVersionString>1.0.4</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>Canva-Verbindung über mcp.canva.com, Befüllen der Folien funktioniert</li><li>Anmeldung ohne Developer Portal, einfach Mit Canva anmelden</li></ul>]]></description>
+      <enclosure url="https://github.com/joeisback/sermonstudio-releases/releases/download/v1.0.4/SermonStudio-1.0.4.zip" length="1697360" type="application/octet-stream" sparkle:edSignature="Lg5fresMtRmiw9YTLLPowKPI2hHTAQ5S1/IdLmJqPzmTT9Lv+jP2Pl5YraM9Kkzr35+qrefvxgUKftRmPQETAg=="/>
+    </item>
+    <item>
       <title>Version 1.0.3</title>
       <pubDate>Tue, 22 Dec 2026 13:18:22 GMT</pubDate>
       <sparkle:version>5</sparkle:version>

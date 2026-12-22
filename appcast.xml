@@ -6,6 +6,15 @@
     <language>de</language>
 <!--ITEMS-->
     <item>
+      <title>Version 1.0.9</title>
+      <pubDate>Tue, 22 Dec 2026 21:13:29 GMT</pubDate>
+      <sparkle:version>11</sparkle:version>
+      <sparkle:shortVersionString>1.0.9</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Mit Notion verbinden wie in Claude (auch geteilte Seiten)</p>]]></description>
+      <enclosure url="https://github.com/joeisback/sermonstudio-releases/releases/download/v1.0.9/SermonStudio-1.0.9.zip" length="1828479" type="application/octet-stream" sparkle:edSignature="B9Uxs/eBDzMYd7wdQyBApSlv3uswk8giVAvfiMCuH6aOwOMAXgoro3jeYK2YppcwXeX5aEipKy+b2dbAYlZaAA=="/>
+    </item>
+    <item>
       <title>Version 1.0.8</title>
       <pubDate>Tue, 22 Dec 2026 21:00:21 GMT</pubDate>
       <sparkle:version>10</sparkle:version>

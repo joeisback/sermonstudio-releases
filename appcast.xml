@@ -6,6 +6,15 @@
     <language>de</language>
 <!--ITEMS-->
     <item>
+      <title>Version 1.0.3</title>
+      <pubDate>Tue, 22 Dec 2026 13:18:22 GMT</pubDate>
+      <sparkle:version>5</sparkle:version>
+      <sparkle:shortVersionString>1.0.3</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Canva-Vorschau deutlich schneller (Antworten werden blockweise über eine offene Verbindung gelesen)</p>]]></description>
+      <enclosure url="https://github.com/joeisback/sermonstudio-releases/releases/download/v1.0.3/SermonStudio-1.0.3.zip" length="1672923" type="application/octet-stream" sparkle:edSignature="GgaxJYctg5wujogRTlUjqpbNabdOhH470ifZEqTOWhnu0/wngAGytDJDe73xOwFHHW+SEJcgTFsIpXMmrWNnBw=="/>
+    </item>
+    <item>
       <title>Version 1.0.2</title>
       <pubDate>Tue, 22 Dec 2026 13:07:21 GMT</pubDate>
       <sparkle:version>4</sparkle:version>

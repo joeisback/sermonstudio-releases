@@ -6,6 +6,15 @@
     <language>de</language>
 <!--ITEMS-->
     <item>
+      <title>Version 1.0.8</title>
+      <pubDate>Tue, 22 Dec 2026 21:00:21 GMT</pubDate>
+      <sparkle:version>10</sparkle:version>
+      <sparkle:shortVersionString>1.0.8</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>Mit Notion anmelden (auch fremde Workspaces)</li><li>Eingefügter Notion-Text behält die Formatierung</li><li>Canva-Vorschau über Autofill</li></ul>]]></description>
+      <enclosure url="https://github.com/joeisback/sermonstudio-releases/releases/download/v1.0.8/SermonStudio-1.0.8.zip" length="1774566" type="application/octet-stream" sparkle:edSignature="mf8yzT0EkG2lJciu35Pwr3vX8tNDMSSsywrsKmzFWzpoMRG95wrVvd8iJPhsvtzX/vstsNTnBwbTyQbX92yGAw=="/>
+    </item>
+    <item>
       <title>Version 1.0.7</title>
       <pubDate>Tue, 22 Dec 2026 19:34:56 GMT</pubDate>
       <sparkle:version>9</sparkle:version>
